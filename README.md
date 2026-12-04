@@ -1,5 +1,5 @@
 <h1 align="center">Hola, soy Alberto Almazán 👋</h1>
-<h3 align="center">IT Manager · Arquitecto de Software · Python/Django & AWS · IA aplicada a procesos de negocio</h3>
+<h3 align="center">IT Manager · Arquitecto de Software · PHP/Wordpress/Laravel · Python/Django & AWS · IA aplicada a procesos de negocio</h3>
 
 <p align="center">
   <a href="mailto:alberto.almazan.vazquez@gmail.com"><img src="https://img.shields.io/badge/Email-alberto.almazan.vazquez%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
