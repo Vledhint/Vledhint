@@ -171,7 +171,7 @@ IT Manager and software architect with **16 years** of development experience an
 
 ### 🤝 Trabajemos juntos
 
-Estoy abierto a posiciones de **Gerente de Sistemas / IT Manager**, **IT Project Manager** y **Engineering Manager**, así como a proyectos de consultoría con **Freelanceos**.
+Estoy abierto a posiciones de **Consultor de IA y Cloud / Director de Sistemas / CTO / Gerente de Sistemas / IT Manager**, **IT Project Manager** y **Engineering Manager**, así como a proyectos de consultoría con **Freelanceos**.
 
 📫 Escríbeme a **alberto.almazan.vazquez@gmail.com**
 
